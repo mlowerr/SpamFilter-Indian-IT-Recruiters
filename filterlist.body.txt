@@ -1,2 +1,3 @@
-Body	contains	Direct Client
-Body	contains	talentemail.com
+Direct Client
+10bits.com
+talentemail.com
